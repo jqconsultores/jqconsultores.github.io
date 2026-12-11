@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://jqconsultores.github.io/sitemap.xml
+
